@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/explorar.css">
+    <title>Mocca</title>
+</head>
+
+<body>
+<div class="app-escritorio">
+    
+    <header class="cabecera">
+        <div class="fila-superior">
+            <a class="marca" href="index.html">
+                <img src="img/logo.png" alt="logo" id="logo">
+                <h1>Usuario</h1>
+            </a>
+            <div class="controles-cabecera">
+                <img class="buscador" src="img/lupa.png" alt="lupa">
+                <a class="acceso-perfil" href="perfil.html">
+                    <img src="img/perfil.png" alt="perfil">
+                </a>
+            </div>
+        </div>
+
+        <nav class="menu-navegacion">
+            <a href="index.html" class="btn-nav perfil">Mi perfil</a>
+            <a href="explorar.html" class="btn-nav explorar">Explorar</a>
+            <a href="#" class="btn-nav generos">Géneros</a>
+            <a href="#" class="btn-nav tendencia">Tendencia</a>
+        </nav>
+    </header>
+
+    <main class="contenido-principal">
+        <div class="contenedor-interno">
+            <section class="saludo">
+                <p><em>Buenos días,</em></p>
+                <h2><em>Usuario</em></h2>
+            </section>
+
+            <section class="seccion-novedades">
+                <details class="desplegable-novedades">
+
+                    <summary class="cabecera-y-visibles">
+                        <div class="cabecera-seccion">
+                            <h2>Novedades</h2>
+                            <span class="flecha">&rarr;</span>
+                        </div>
+
+                        <div class="carrusel-novedades">
+                            <article class="tarjeta-novedad">
+                                <img src="img/explorar/jugueteYanBlock.jpg" alt="Juguete">
+                                <h3>Juguete</h3>
+                                <p>Yan Block, NTG...</p>
+                            </article>
+                            <article class="tarjeta-novedad">
+                                <img src="img/explorar/dichavateIce.png" alt="Dichavate">
+                                <h3>Dichavate</h3>
+                                <p>Ye Ice, Dilan, Rey Tony...</p>
+                            </article>
+                            <article class="tarjeta-novedad">
+                                <img src="img/explorar/kokoOmar.png" alt="KOKO">
+                                <h3>KOKO</h3>
+                                <p>Omar Courtz</p>
+                            </article>
+                        </div>
+                    </summary>
+
+                    <div class="carrusel-novedades desplegadas">
+                        <article class="tarjeta-novedad">
+                            <img src="img/explorar/aySanMiguelRomeo.png" alt="Ay! San Miguel">
+                            <h3>Ay! San Miguel</h3>
+                            <p>Romeo Santos</p>
+                        </article>
+                        <article class="tarjeta-novedad">
+                            <img src="img/explorar/reinaROA.png" alt="REINA">
+                            <h3>REINA</h3>
+                            <p>ROA</p>
+                        </article>
+                    </div>
+
+                </details>
+            </section>
+
+            <section class="seccion-generos">
+                <h2>Tus géneros</h2>
+                <div class="grid-generos">
+                    <article class="item-genero">
+                        <img src="img/explorar/aySanMiguelRomeo.png" alt="Bachata">
+                        <p>Bachata</p>
+                    </article>
+                    <article class="item-genero">
+                        <img src="img/explorar/reinaROA.png" alt="Música urbana">
+                        <p>Música <br> urbana</p>
+                    </article>
+                    <article class="item-genero">
+                        <img src="img/explorar/boleroJose.png" alt="Bolero">
+                        <p>Bolero</p>
+                    </article>
+                    <article class="item-genero">
+                        <img src="img/explorar/popBruno.png" alt="Pop">
+                        <p>Pop</p>
+                    </article>
+                    <article class="item-genero">
+                        <img src="img/indice/antes-de-ti.png" alt="Balada">
+                        <p>Balada</p>
+                    </article>
+                    <article class="item-genero">
+                        <img src="img/explorar/salsaAdoles.jpg" alt="Salsa">
+                        <p>Salsa</p>
+                    </article>
+                    <article class="item-genero">
+                        <img src="img/explorar/planB.jpg" alt="Tienes Reparto">
+                        <p>Reparto</p>
+                    </article>
+                    <article class="item-genero">
+                        <img src="img/explorar/rancheraVicente.jpg" alt="Ranchera">
+                        <p>Ranchera</p>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="reproductor-inferior">
+        <div class="info-reproductor">
+            <img src="img/explorar/reykon.jpg" alt="La Santa">
+            <div class="texto-reproductor">
+                <strong>La santa</strong>
+                <p>Reykon el Líder</p>
+            </div>
+        </div>
+        <div class="controles-reproductor">
+            <span>⇄</span>
+            <span>⏮</span>
+            <button class="btn-play">❚❚</button>
+            <span>⏭</span>
+        </div>
+        <div class="barra-progreso">
+            <div class="progreso-actual"></div>
+        </div>
+    </footer>
+</div>
+</body>
+
+</html>

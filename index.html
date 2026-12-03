@@ -17,7 +17,7 @@
             </a>
             <nav>
                 <a href="index.html">Mi perfil</a>
-                <a href="">Explorar</a>
+                <a href="explorar.html">Explorar</a>
                 <a href="">Géneros</a>
                 <a href="">Tendencia</a>
             </nav>
@@ -91,11 +91,15 @@
         </section>
 
         <section id="historial">
-            <div class="cabecera-historial">
-                <h2>Historial de escucha</h2>
-                <a href="#historial">Ver historial completo</a>
-            </div>
-            <h3 class="dia-historial">Hoy</h3>
+        <div class="cabecera-historial">
+            <h2>Historial de escucha</h2>
+            <a href="#historial">Ver historial completo</a>
+        </div>
+
+        <details class="bloque-desplegable">
+            <summary>
+                <h3 class="dia-historial" style="display: inline-block; cursor: pointer;">Hoy</h3>
+            </summary>
             <div class="carrusel canciones-del-dia">
                 <article class="cancion">
                     <img src="img/indice/risk-it-all.png" alt="risk it all">
@@ -123,7 +127,12 @@
                     <p>José José</p>
                 </article>
             </div>
-            <h3 class="dia-historial">Ayer</h3>
+        </details>
+
+        <details class="bloque-desplegable">
+            <summary>
+                <h3 class="dia-historial" style="display: inline-block; cursor: pointer;">Ayer</h3>
+            </summary>
             <div class="carrusel canciones-del-dia">
                 <article class="cancion">
                     <img src="img/indice/reminiscencias.png" alt="reminiscencias">
@@ -151,7 +160,12 @@
                     <p>Mon Laferte</p>
                 </article>
             </div>
-            <h3 class="dia-historial">20 de noviembre</h3>
+        </details>
+
+        <details class="bloque-desplegable">
+            <summary>
+                <h3 class="dia-historial" style="display: inline-block; cursor: pointer;">20 de noviembre</h3>
+            </summary>
             <div class="carrusel canciones-del-dia">
                 <article class="cancion">
                     <img src="img/indice/vamos-a-darnos-un-tiempo.png" alt="vamos a darnos un tiempo">
@@ -179,7 +193,8 @@
                     <p>Galy Galiano</p>
                 </article>
             </div>
-        </section>
+        </details>
+    </section>
         <section>
             <h2>Actividad reciente</h2>
             <ul class="lista-actividad">
