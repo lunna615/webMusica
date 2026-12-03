@@ -1,3 +1,6 @@
+@import url("cabecera-principal.css");
+@import url("reproductor.css");
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -11,20 +14,8 @@ body {
     padding-bottom: 90px; 
 }
 
-/* Contenedor para mantener todo alineado */
-.app-escritorio {
-    width: 100%;
-    max-width: 900px;     
-    margin: 0 auto;      
-    padding: 20px;
-    box-sizing: border-box;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;           
-}
-
 .contenido-principal {
-    width: 100%;
+    padding-top: 20px;
     display: flex;
     flex-direction: column;
     gap: 30px;
@@ -36,88 +27,6 @@ body {
     display: flex;
     flex-direction: column;
     gap: 30px;
-}
-
-.cabecera {
-    background-color: #120c07;
-    padding: 10px 0 15px 0;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    width: 100%;
-    box-sizing: border-box;
-}
-
-.fila-superior {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-}
-
-.marca {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-}
-
-#logo {
-    width: 60px;
-    height: 50px;
-    object-fit: contain;
-}
-
-.marca h1 {
-    font-size: 25px;
-    font-weight: bold;
-    letter-spacing: 0.5px;
-    color: #fff2ea;
-}
-
-.controles-cabecera {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
-
-.menu-navegacion {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-
-.buscador,
-.acceso-perfil img {
-    display: block;
-    width: 42px;
-    cursor: pointer;
-}
-
-.btn-nav {
-    padding: 8px 16px;
-    text-decoration: none;
-    color: #ffffff;
-    background-color: #2e1e10;
-    transition: background-color 0.2s;
-    margin: 0;
-}
-
-.perfil {
-    border-radius: 20px; 
-}
-
-.explorar {
-    border-radius: 50px; 
-    background-color: #ad5127;
-}
-
-.generos {
-    border-radius: 20px; 
-}
-
-.tendencia {
-    border-radius: 20px; 
 }
 
 .saludo p {
@@ -297,109 +206,3 @@ body {
     width: 100%;
 }
 
-.reproductor-inferior {
-    background-color: #ad5127;
-    border-radius: 12px;
-    padding: 10px 14px; 
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin: 25px auto 10px auto; 
-    position: relative;
-    overflow: hidden;
-    box-sizing: border-box;
-    width: 90%;
-    max-width: 600px;
-}
-
-.info-reproductor {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex: 1;
-    min-width: 0;
-}
-
-.info-reproductor img {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%; 
-    object-fit: cover;
-    flex-shrink: 0;
-}
-
-.texto-reproductor {
-    overflow: hidden;
-}
-
-.texto-reproductor strong {
-    font-size: 14px;
-    display: block;
-    color: #ffffff;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-
-.texto-reproductor p {
-    font-size: 12px;
-    margin: 0;
-    color: #f7dcd1;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-
-.controles-reproductor {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    color: #513f30;
-    font-size: 20px;
-    flex-shrink: 0;
-}
-
-.controles-reproductor span {
-    cursor: pointer;
-    opacity: 0.9;
-    transition: opacity 0.2s;
-}
-
-.controles-reproductor span:hover {
-    opacity: 1;
-}
-
-.btn-play {
-    background-color: #513f30;
-    color: #ffffff;
-    border: none;
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
-    font-size: 10px; /* Equivalente a 0.6rem */
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-weight: bold;
-    transition: transform 0.15s;
-}
-
-.btn-play:hover {
-    transform: scale(1.08);
-}
-
-.barra-progreso {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background-color: rgba(0, 0, 0, 0.25);
-}
-
-.progreso-actual {
-    width: 45%;
-    height: 100%;
-    background-color: #ffeed4;
-}

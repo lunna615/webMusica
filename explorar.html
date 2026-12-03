@@ -3,19 +3,25 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600&amp;family=Open+Sans:wght@400;600;700&amp;display=swap">
     <link rel="stylesheet" href="css/explorar.css">
     <title>Mocca</title>
 </head>
 
 <body>
-<div class="app-escritorio">
-    
-    <header class="cabecera">
-        <div class="fila-superior">
+    <header>
+        <div class="contenedor cabecera">
             <a class="marca" href="index.html">
                 <img src="img/logo.png" alt="logo" id="logo">
-                <h1>Usuario</h1>
+                <h1>Mocca</h1>
             </a>
+            <nav>
+                <a href="index.html">Mi perfil</a>
+                <a href="explorar.html">Explorar</a>
+                <a href="">Géneros</a>
+                <a href="">Tendencia</a>
+            </nav>
             <div class="controles-cabecera">
                 <img class="buscador" src="img/lupa.png" alt="lupa">
                 <a class="acceso-perfil" href="perfil.html">
@@ -23,16 +29,8 @@
                 </a>
             </div>
         </div>
-
-        <nav class="menu-navegacion">
-            <a href="index.html" class="btn-nav perfil">Mi perfil</a>
-            <a href="explorar.html" class="btn-nav explorar">Explorar</a>
-            <a href="#" class="btn-nav generos">Géneros</a>
-            <a href="#" class="btn-nav tendencia">Tendencia</a>
-        </nav>
     </header>
-
-    <main class="contenido-principal">
+    <main class="contenedor contenido-principal">
         <div class="contenedor-interno">
             <section class="saludo">
                 <p><em>Buenos días,</em></p>
@@ -123,25 +121,28 @@
         </div>
     </main>
 
-    <footer class="reproductor-inferior">
-        <div class="info-reproductor">
-            <img src="img/explorar/reykon.jpg" alt="La Santa">
-            <div class="texto-reproductor">
-                <strong>La santa</strong>
-                <p>Reykon el Líder</p>
+    <footer class="reproductor">
+        <div class="contenedor reproduciendo">
+            <div class="cancion-reproductor">
+                <img src="img/explorar/reykon.jpg" alt="la santa">
+                <div>
+                    <strong>La santa</strong>
+                    <span>Reykon el Líder</span>
+                </div>
+            </div>
+            <div class="controles-reproduciendo">
+                <p>‹</p>
+                <p class="boton-reproducir">▶</p>
+                <p>›</p>
+            </div>
+            <div class="progreso-cancion"></div>
+            <p class="boton-favorito">♡</p>
+            <div class="control-volumen">
+                <p class="icono-volumen">🔈︎</p>
+                <span class="volumen"></span>
             </div>
         </div>
-        <div class="controles-reproductor">
-            <span>⇄</span>
-            <span>⏮</span>
-            <button class="btn-play">❚❚</button>
-            <span>⏭</span>
-        </div>
-        <div class="barra-progreso">
-            <div class="progreso-actual"></div>
-        </div>
     </footer>
-</div>
 </body>
 
 </html>

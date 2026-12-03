@@ -1,0 +1,72 @@
+.contenedor {
+    width: 92%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* CABECERA Y NAVEGACIÓN */
+header {
+    background-color: #2c1f15;
+}
+
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+}
+
+.marca, .controles-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+header a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+nav a {
+    padding: 8px 2px;
+    font-size: 18px;
+}
+
+nav a:hover,
+nav a:focus {
+    box-shadow: 0 2px #be5504;
+}
+
+#logo {
+    width: 38px;
+}
+
+.buscador,
+.acceso-perfil img {
+    display: block;
+    width: 52px;
+}
+
+@media (max-width: 700px) {
+    .cabecera {
+        flex-wrap: wrap; 
+    }
+
+    nav {
+        order: 1; 
+        width: 100%;
+    }
+}

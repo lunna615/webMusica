@@ -1,0 +1,70 @@
+/** REPRODUCTOR INFERIOR */
+.reproductor {
+    background-color: #2c1f15;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-top: 1px solid #997d65;
+}
+
+.reproduciendo, .cancion-reproductor, .controles-reproduciendo, .control-volumen {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.reproduciendo {
+    padding: 7px 0;
+}
+
+.reproductor p {
+    border: none;
+}
+
+.reproductor .boton-reproducir {
+    background-color: #be5504;
+}
+
+.progreso-cancion,
+.volumen {
+    height: 2px;
+    background-color: #997d65;
+}
+
+.progreso-cancion {
+    flex: 1;
+}
+
+.volumen {
+    width: 36px;
+}
+
+.icono-volumen {
+    font-size: 20px;
+}
+
+.cancion-reproductor img {
+    width: 38px;
+    border-radius: 50%;
+}
+
+.cancion-reproductor span {
+    display: block;
+    font-size: 12px;
+}
+
+.controles-reproduciendo p,
+.boton-favorito {
+    padding: 5px 9px;
+    border: 1px solid #4a3525;
+    border-radius: 14px;
+    background-color: #2c1f15;
+    color: #eedcc8;
+}
+
+@media (max-width: 700px) {
+    .volumen {
+        width: 24px;
+    }
+}
